@@ -1,0 +1,81 @@
+{
+  "total_districts": 35,
+  "reporting_period": "January 2025 \u2013 December 2025 (Full Year)",
+  "latest_month": "2025-12",
+  "total_satellite_observations": 420,
+  "statewide_annual_mean": 0.0001790125600265555,
+  "highest_district": {
+    "name": "Mumbai city",
+    "mean": 0.00021631490733172216,
+    "rank": 1
+  },
+  "lowest_district": {
+    "name": "Osmanabad",
+    "mean": 0.0001594114922458925,
+    "rank": 35
+  },
+  "highest_month": {
+    "month": "2025-03",
+    "name": "March 2025",
+    "mean": 0.000239644439890226
+  },
+  "lowest_month": {
+    "month": "2025-08",
+    "name": "August 2025",
+    "mean": 0.00010465367553155696
+  },
+  "monthly_trend": [
+    {
+      "month": "2025-01",
+      "mean_hcho": 0.00020035119540901545
+    },
+    {
+      "month": "2025-02",
+      "mean_hcho": 0.00020655178497078414
+    },
+    {
+      "month": "2025-03",
+      "mean_hcho": 0.000239644439890226
+    },
+    {
+      "month": "2025-04",
+      "mean_hcho": 0.00023450464129812538
+    },
+    {
+      "month": "2025-05",
+      "mean_hcho": 0.0002246370022205412
+    },
+    {
+      "month": "2025-06",
+      "mean_hcho": 0.00016535985338441228
+    },
+    {
+      "month": "2025-07",
+      "mean_hcho": 0.00012334719619261025
+    },
+    {
+      "month": "2025-08",
+      "mean_hcho": 0.00010465367553155696
+    },
+    {
+      "month": "2025-09",
+      "mean_hcho": 0.00012820302806553128
+    },
+    {
+      "month": "2025-10",
+      "mean_hcho": 0.0001665185223140704
+    },
+    {
+      "month": "2025-11",
+      "mean_hcho": 0.00018751691920222596
+    },
+    {
+      "month": "2025-12",
+      "mean_hcho": 0.00016686246183956696
+    }
+  ],
+  "unmonitored_districts_count": 19,
+  "monitored_districts_count": 16,
+  "mumbai_model_mae": 14.99,
+  "mumbai_model_r2": 0.715
+}

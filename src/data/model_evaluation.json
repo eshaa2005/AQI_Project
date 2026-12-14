@@ -1,0 +1,77 @@
+{
+  "benchmarks": {
+    "Persistence": {
+      "MAE": 15.44,
+      "RMSE": 21.95,
+      "R2": 0.667
+    },
+    "RandomForest_without_HCHO": {
+      "MAE": 16.02,
+      "RMSE": 20.76,
+      "R2": 0.702
+    },
+    "RandomForest_with_HCHO": {
+      "MAE": 14.99,
+      "RMSE": 20.3,
+      "R2": 0.715
+    }
+  },
+  "model_type": "RandomForestRegressor (n_estimators=100, criterion=squared_error)",
+  "features": [
+    {
+      "feature": "AQI_previous_day",
+      "label": "Previous Day Ground AQI",
+      "importance": 0.747654,
+      "observed_in_rural": false,
+      "source": "CPCB Continuous Ground Station"
+    },
+    {
+      "feature": "d2m",
+      "label": "2m Dewpoint Temperature",
+      "importance": 0.139994,
+      "observed_in_rural": false,
+      "source": "ERA5 Gridded Reanalysis (Requires Spatial Interpolation)"
+    },
+    {
+      "feature": "u10",
+      "label": "10m U-Wind Component (Eastward)",
+      "importance": 0.042211,
+      "observed_in_rural": false,
+      "source": "ERA5 Gridded Reanalysis"
+    },
+    {
+      "feature": "t2m",
+      "label": "2m Air Temperature",
+      "importance": 0.028213,
+      "observed_in_rural": false,
+      "source": "ERA5 Gridded Reanalysis"
+    },
+    {
+      "feature": "v10",
+      "label": "10m V-Wind Component (Northward)",
+      "importance": 0.016144,
+      "observed_in_rural": false,
+      "source": "ERA5 Gridded Reanalysis"
+    },
+    {
+      "feature": "wind_speed",
+      "label": "Wind Speed (Scalar)",
+      "importance": 0.014937,
+      "observed_in_rural": false,
+      "source": "Derived from u10, v10"
+    },
+    {
+      "feature": "HCHO",
+      "label": "Tropospheric HCHO Column Density",
+      "importance": 0.010846,
+      "observed_in_rural": true,
+      "source": "Sentinel-5P TROPOMI Satellite (Available Statewide)"
+    }
+  ],
+  "hcho_impact_summary": {
+    "mae_reduction": 1.03,
+    "rmse_reduction": 0.46,
+    "r2_gain": 0.013
+  },
+  "scientific_conclusion": "Incorporating Sentinel-5P TROPOMI HCHO column density produces a measurable improvement in AQI prediction accuracy (MAE decreases from 16.02 to 14.99, R2 increases from 0.702 to 0.715). However, 74.77% of feature importance rests on AQI_previous_day, highlighting the critical architectural challenge of transferring this urban model to unmonitored rural regions where ground truth is absent."
+}

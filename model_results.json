@@ -1,0 +1,17 @@
+{
+    "Persistence": {
+        "MAE": 15.44,
+        "RMSE": 21.95,
+        "R2": 0.667
+    },
+    "RandomForest_without_HCHO": {
+        "MAE": 16.02,
+        "RMSE": 20.76,
+        "R2": 0.702
+    },
+    "RandomForest_with_HCHO": {
+        "MAE": 14.99,
+        "RMSE": 20.3,
+        "R2": 0.715
+    }
+}

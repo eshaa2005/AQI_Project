@@ -1,0 +1,2802 @@
+[
+  {
+    "district": "Mumbai city",
+    "hq": "Mumbai",
+    "zone": "Konkan",
+    "type": "Urban / Mega Coastal",
+    "cpcb_stations": 10,
+    "has_cpcb_ground_truth": true,
+    "annual_mean_hcho": 0.00021631490733172216,
+    "min_hcho": 6.950964649275327e-05,
+    "max_hcho": 0.0003297035238071768,
+    "std_hcho": 7.688486621997798e-05,
+    "total_satellite_images": 5170,
+    "centroid": [
+      18.9564,
+      72.8279
+    ],
+    "monthly_series": [
+      {
+        "month": "2025-01",
+        "mean_hcho": 0.0003297035238071768,
+        "image_count": 440
+      },
+      {
+        "month": "2025-02",
+        "mean_hcho": 0.0002696920119487244,
+        "image_count": 397
+      },
+      {
+        "month": "2025-03",
+        "mean_hcho": 0.0002619618434031799,
+        "image_count": 436
+      },
+      {
+        "month": "2025-04",
+        "mean_hcho": 0.00023813255492399651,
+        "image_count": 426
+      },
+      {
+        "month": "2025-05",
+        "mean_hcho": 0.0001877055160173715,
+        "image_count": 438
+      },
+      {
+        "month": "2025-06",
+        "mean_hcho": 0.00014867447557103032,
+        "image_count": 426
+      },
+      {
+        "month": "2025-07",
+        "mean_hcho": 0.0001402825977358031,
+        "image_count": 440
+      },
+      {
+        "month": "2025-08",
+        "mean_hcho": 6.950964649275327e-05,
+        "image_count": 440
+      },
+      {
+        "month": "2025-09",
+        "mean_hcho": 0.0001424812395037413,
+        "image_count": 425
+      },
+      {
+        "month": "2025-10",
+        "mean_hcho": 0.0002765339696070572,
+        "image_count": 439
+      },
+      {
+        "month": "2025-11",
+        "mean_hcho": 0.00027282597884372545,
+        "image_count": 424
+      },
+      {
+        "month": "2025-12",
+        "mean_hcho": 0.0002582755301261062,
+        "image_count": 439
+      }
+    ],
+    "rank": 1
+  },
+  {
+    "district": "Mumbai Suburban",
+    "hq": "Bandra",
+    "zone": "Konkan",
+    "type": "Urban / Dense Coastal",
+    "cpcb_stations": 11,
+    "has_cpcb_ground_truth": true,
+    "annual_mean_hcho": 0.00021447387331323314,
+    "min_hcho": 0.0001023507857265402,
+    "max_hcho": 0.0003292504095472105,
+    "std_hcho": 7.667899939180834e-05,
+    "total_satellite_images": 5170,
+    "centroid": [
+      19.1341,
+      72.8169
+    ],
+    "monthly_series": [
+      {
+        "month": "2025-01",
+        "mean_hcho": 0.0003292504095472105,
+        "image_count": 440
+      },
+      {
+        "month": "2025-02",
+        "mean_hcho": 0.00025636052542113045,
+        "image_count": 397
+      },
+      {
+        "month": "2025-03",
+        "mean_hcho": 0.0002795153294560665,
+        "image_count": 436
+      },
+      {
+        "month": "2025-04",
+        "mean_hcho": 0.00023764540351962503,
+        "image_count": 426
+      },
+      {
+        "month": "2025-05",
+        "mean_hcho": 0.0002041756899364625,
+        "image_count": 438
+      },
+      {
+        "month": "2025-06",
+        "mean_hcho": 0.00011343314072557693,
+        "image_count": 426
+      },
+      {
+        "month": "2025-07",
+        "mean_hcho": 0.00012918770526931366,
+        "image_count": 440
+      },
+      {
+        "month": "2025-08",
+        "mean_hcho": 0.0001023507857265402,
+        "image_count": 440
+      },
+      {
+        "month": "2025-09",
+        "mean_hcho": 0.00013335922574713618,
+        "image_count": 425
+      },
+      {
+        "month": "2025-10",
+        "mean_hcho": 0.0002661364669944195,
+        "image_count": 439
+      },
+      {
+        "month": "2025-11",
+        "mean_hcho": 0.000285803735918233,
+        "image_count": 424
+      },
+      {
+        "month": "2025-12",
+        "mean_hcho": 0.00023646806149708372,
+        "image_count": 439
+      }
+    ],
+    "rank": 2
+  },
+  {
+    "district": "Garhchiroli",
+    "hq": "Gadchiroli",
+    "zone": "Vidarbha",
+    "type": "Rural / Forest & Tribal Belt",
+    "cpcb_stations": 0,
+    "has_cpcb_ground_truth": false,
+    "annual_mean_hcho": 0.00020841543703731255,
+    "min_hcho": 0.00014669631248191475,
+    "max_hcho": 0.0003083028060768509,
+    "std_hcho": 5.91913430175842e-05,
+    "total_satellite_images": 5170,
+    "centroid": [
+      19.7931,
+      80.3088
+    ],
+    "monthly_series": [
+      {
+        "month": "2025-01",
+        "mean_hcho": 0.0001825403865274863,
+        "image_count": 440
+      },
+      {
+        "month": "2025-02",
+        "mean_hcho": 0.000230652062024897,
+        "image_count": 397
+      },
+      {
+        "month": "2025-03",
+        "mean_hcho": 0.0003083028060768509,
+        "image_count": 436
+      },
+      {
+        "month": "2025-04",
+        "mean_hcho": 0.0002732146299873916,
+        "image_count": 426
+      },
+      {
+        "month": "2025-05",
+        "mean_hcho": 0.00029056363981475183,
+        "image_count": 438
+      },
+      {
+        "month": "2025-06",
+        "mean_hcho": 0.0002529114747134427,
+        "image_count": 426
+      },
+      {
+        "month": "2025-07",
+        "mean_hcho": 0.00015486003657622213,
+        "image_count": 440
+      },
+      {
+        "month": "2025-08",
+        "mean_hcho": 0.00014669631248191475,
+        "image_count": 440
+      },
+      {
+        "month": "2025-09",
+        "mean_hcho": 0.00015335639016487713,
+        "image_count": 425
+      },
+      {
+        "month": "2025-10",
+        "mean_hcho": 0.00015864829715630564,
+        "image_count": 439
+      },
+      {
+        "month": "2025-11",
+        "mean_hcho": 0.00017387159246995334,
+        "image_count": 424
+      },
+      {
+        "month": "2025-12",
+        "mean_hcho": 0.00017536761645365728,
+        "image_count": 439
+      }
+    ],
+    "rank": 3
+  },
+  {
+    "district": "Chandrapur",
+    "hq": "Chandrapur",
+    "zone": "Vidarbha",
+    "type": "Industrial / Coal & Thermal Belt",
+    "cpcb_stations": 2,
+    "has_cpcb_ground_truth": true,
+    "annual_mean_hcho": 0.00020336830702757401,
+    "min_hcho": 0.00013969497083503668,
+    "max_hcho": 0.00030002041093711834,
+    "std_hcho": 5.506635880734062e-05,
+    "total_satellite_images": 5170,
+    "centroid": [
+      20.0938,
+      79.3155
+    ],
+    "monthly_series": [
+      {
+        "month": "2025-01",
+        "mean_hcho": 0.000187219955777916,
+        "image_count": 440
+      },
+      {
+        "month": "2025-02",
+        "mean_hcho": 0.0002187205335452312,
+        "image_count": 397
+      },
+      {
+        "month": "2025-03",
+        "mean_hcho": 0.00026825995733467564,
+        "image_count": 436
+      },
+      {
+        "month": "2025-04",
+        "mean_hcho": 0.00028465729764533515,
+        "image_count": 426
+      },
+      {
+        "month": "2025-05",
+        "mean_hcho": 0.00030002041093711834,
+        "image_count": 438
+      },
+      {
+        "month": "2025-06",
+        "mean_hcho": 0.0002166318101864,
+        "image_count": 426
+      },
+      {
+        "month": "2025-07",
+        "mean_hcho": 0.00015323377308123544,
+        "image_count": 440
+      },
+      {
+        "month": "2025-08",
+        "mean_hcho": 0.00013969497083503668,
+        "image_count": 440
+      },
+      {
+        "month": "2025-09",
+        "mean_hcho": 0.0001522466647400333,
+        "image_count": 425
+      },
+      {
+        "month": "2025-10",
+        "mean_hcho": 0.00016194121783187626,
+        "image_count": 439
+      },
+      {
+        "month": "2025-11",
+        "mean_hcho": 0.00019351470420087068,
+        "image_count": 424
+      },
+      {
+        "month": "2025-12",
+        "mean_hcho": 0.0001642783882151591,
+        "image_count": 439
+      }
+    ],
+    "rank": 4
+  },
+  {
+    "district": "Raigarh",
+    "hq": "Alibag",
+    "zone": "Konkan",
+    "type": "Coastal / Semi-Industrial",
+    "cpcb_stations": 1,
+    "has_cpcb_ground_truth": true,
+    "annual_mean_hcho": 0.00020202887323955186,
+    "min_hcho": 9.572488923893685e-05,
+    "max_hcho": 0.00030565083339108176,
+    "std_hcho": 7.862730542682208e-05,
+    "total_satellite_images": 5170,
+    "centroid": [
+      18.5153,
+      73.0165
+    ],
+    "monthly_series": [
+      {
+        "month": "2025-01",
+        "mean_hcho": 0.00028780700908987664,
+        "image_count": 440
+      },
+      {
+        "month": "2025-02",
+        "mean_hcho": 0.00027171368747314984,
+        "image_count": 397
+      },
+      {
+        "month": "2025-03",
+        "mean_hcho": 0.00030565083339108176,
+        "image_count": 436
+      },
+      {
+        "month": "2025-04",
+        "mean_hcho": 0.0002823072169051775,
+        "image_count": 426
+      },
+      {
+        "month": "2025-05",
+        "mean_hcho": 0.0002068300288724776,
+        "image_count": 438
+      },
+      {
+        "month": "2025-06",
+        "mean_hcho": 0.0001087489581360228,
+        "image_count": 426
+      },
+      {
+        "month": "2025-07",
+        "mean_hcho": 0.00011697969791836844,
+        "image_count": 440
+      },
+      {
+        "month": "2025-08",
+        "mean_hcho": 0.00010107788499478196,
+        "image_count": 440
+      },
+      {
+        "month": "2025-09",
+        "mean_hcho": 9.572488923893685e-05,
+        "image_count": 425
+      },
+      {
+        "month": "2025-10",
+        "mean_hcho": 0.00020013538521330412,
+        "image_count": 439
+      },
+      {
+        "month": "2025-11",
+        "mean_hcho": 0.00023412588001648952,
+        "image_count": 424
+      },
+      {
+        "month": "2025-12",
+        "mean_hcho": 0.00021324500762495544,
+        "image_count": 439
+      }
+    ],
+    "rank": 5
+  },
+  {
+    "district": "Gondiya",
+    "hq": "Gondia",
+    "zone": "Vidarbha",
+    "type": "Rural / Forest & Paddy Belt",
+    "cpcb_stations": 0,
+    "has_cpcb_ground_truth": false,
+    "annual_mean_hcho": 0.00020155169357679429,
+    "min_hcho": 0.0001556139087533883,
+    "max_hcho": 0.000286160489278178,
+    "std_hcho": 4.7415618236616265e-05,
+    "total_satellite_images": 5170,
+    "centroid": [
+      21.2239,
+      80.1749
+    ],
+    "monthly_series": [
+      {
+        "month": "2025-01",
+        "mean_hcho": 0.00017420520870712407,
+        "image_count": 440
+      },
+      {
+        "month": "2025-02",
+        "mean_hcho": 0.00018779397736553864,
+        "image_count": 397
+      },
+      {
+        "month": "2025-03",
+        "mean_hcho": 0.00024066572933560397,
+        "image_count": 436
+      },
+      {
+        "month": "2025-04",
+        "mean_hcho": 0.0002409737409882629,
+        "image_count": 426
+      },
+      {
+        "month": "2025-05",
+        "mean_hcho": 0.000286160489278178,
+        "image_count": 438
+      },
+      {
+        "month": "2025-06",
+        "mean_hcho": 0.0002808073764219877,
+        "image_count": 426
+      },
+      {
+        "month": "2025-07",
+        "mean_hcho": 0.0001686981677059307,
+        "image_count": 440
+      },
+      {
+        "month": "2025-08",
+        "mean_hcho": 0.0001556139087533883,
+        "image_count": 440
+      },
+      {
+        "month": "2025-09",
+        "mean_hcho": 0.0001671729533937237,
+        "image_count": 425
+      },
+      {
+        "month": "2025-10",
+        "mean_hcho": 0.0001779028776404648,
+        "image_count": 439
+      },
+      {
+        "month": "2025-11",
+        "mean_hcho": 0.00018071371612095004,
+        "image_count": 424
+      },
+      {
+        "month": "2025-12",
+        "mean_hcho": 0.00015791217721037847,
+        "image_count": 439
+      }
+    ],
+    "rank": 6
+  },
+  {
+    "district": "Bhandara",
+    "hq": "Bhandara",
+    "zone": "Vidarbha",
+    "type": "Rural / Lakes & Rice Bowl",
+    "cpcb_stations": 0,
+    "has_cpcb_ground_truth": false,
+    "annual_mean_hcho": 0.0002012478512641841,
+    "min_hcho": 0.00014218539604505333,
+    "max_hcho": 0.00028579407588911955,
+    "std_hcho": 4.5424527865039085e-05,
+    "total_satellite_images": 5170,
+    "centroid": [
+      21.2115,
+      80.1092
+    ],
+    "monthly_series": [
+      {
+        "month": "2025-01",
+        "mean_hcho": 0.000183907943643136,
+        "image_count": 440
+      },
+      {
+        "month": "2025-02",
+        "mean_hcho": 0.0001941401739441252,
+        "image_count": 397
+      },
+      {
+        "month": "2025-03",
+        "mean_hcho": 0.0002409775809664438,
+        "image_count": 436
+      },
+      {
+        "month": "2025-04",
+        "mean_hcho": 0.00024294666497575625,
+        "image_count": 426
+      },
+      {
+        "month": "2025-05",
+        "mean_hcho": 0.00028579407588911955,
+        "image_count": 438
+      },
+      {
+        "month": "2025-06",
+        "mean_hcho": 0.0002614142222130148,
+        "image_count": 426
+      },
+      {
+        "month": "2025-07",
+        "mean_hcho": 0.000175132897465884,
+        "image_count": 440
+      },
+      {
+        "month": "2025-08",
+        "mean_hcho": 0.00014218539604505333,
+        "image_count": 440
+      },
+      {
+        "month": "2025-09",
+        "mean_hcho": 0.00016384139438586518,
+        "image_count": 425
+      },
+      {
+        "month": "2025-10",
+        "mean_hcho": 0.0001781430509156038,
+        "image_count": 439
+      },
+      {
+        "month": "2025-11",
+        "mean_hcho": 0.00019040731030150373,
+        "image_count": 424
+      },
+      {
+        "month": "2025-12",
+        "mean_hcho": 0.0001560835044247035,
+        "image_count": 439
+      }
+    ],
+    "rank": 7
+  },
+  {
+    "district": "Thane",
+    "hq": "Thane",
+    "zone": "Konkan",
+    "type": "Urban / Industrial Corridor",
+    "cpcb_stations": 4,
+    "has_cpcb_ground_truth": true,
+    "annual_mean_hcho": 0.00019471817298005736,
+    "min_hcho": 0.00011439677469024672,
+    "max_hcho": 0.0002586727193047978,
+    "std_hcho": 4.749309364511138e-05,
+    "total_satellite_images": 5170,
+    "centroid": [
+      19.5377,
+      72.8449
+    ],
+    "monthly_series": [
+      {
+        "month": "2025-01",
+        "mean_hcho": 0.00025056189826409353,
+        "image_count": 440
+      },
+      {
+        "month": "2025-02",
+        "mean_hcho": 0.00021144385305444472,
+        "image_count": 397
+      },
+      {
+        "month": "2025-03",
+        "mean_hcho": 0.0002586727193047978,
+        "image_count": 436
+      },
+      {
+        "month": "2025-04",
+        "mean_hcho": 0.00024721477645230067,
+        "image_count": 426
+      },
+      {
+        "month": "2025-05",
+        "mean_hcho": 0.0002111464945250681,
+        "image_count": 438
+      },
+      {
+        "month": "2025-06",
+        "mean_hcho": 0.0001490943277772308,
+        "image_count": 426
+      },
+      {
+        "month": "2025-07",
+        "mean_hcho": 0.0001489557631193738,
+        "image_count": 440
+      },
+      {
+        "month": "2025-08",
+        "mean_hcho": 0.00011439677469024672,
+        "image_count": 440
+      },
+      {
+        "month": "2025-09",
+        "mean_hcho": 0.00013779790951290132,
+        "image_count": 425
+      },
+      {
+        "month": "2025-10",
+        "mean_hcho": 0.0001981757747416681,
+        "image_count": 439
+      },
+      {
+        "month": "2025-11",
+        "mean_hcho": 0.00021515473341661927,
+        "image_count": 424
+      },
+      {
+        "month": "2025-12",
+        "mean_hcho": 0.0001940030509019434,
+        "image_count": 439
+      }
+    ],
+    "rank": 8
+  },
+  {
+    "district": "Ratnagiri",
+    "hq": "Ratnagiri",
+    "zone": "Konkan",
+    "type": "Rural / Coastal Agro & Forest",
+    "cpcb_stations": 0,
+    "has_cpcb_ground_truth": false,
+    "annual_mean_hcho": 0.00019267153837713448,
+    "min_hcho": 7.928073094735611e-05,
+    "max_hcho": 0.0002953048223768405,
+    "std_hcho": 7.442343079914742e-05,
+    "total_satellite_images": 5170,
+    "centroid": [
+      17.1771,
+      73.2973
+    ],
+    "monthly_series": [
+      {
+        "month": "2025-01",
+        "mean_hcho": 0.0002469360563429587,
+        "image_count": 440
+      },
+      {
+        "month": "2025-02",
+        "mean_hcho": 0.0002763430980969972,
+        "image_count": 397
+      },
+      {
+        "month": "2025-03",
+        "mean_hcho": 0.0002953048223768405,
+        "image_count": 436
+      },
+      {
+        "month": "2025-04",
+        "mean_hcho": 0.00028160150713110624,
+        "image_count": 426
+      },
+      {
+        "month": "2025-05",
+        "mean_hcho": 0.00018394947910540277,
+        "image_count": 438
+      },
+      {
+        "month": "2025-06",
+        "mean_hcho": 0.00010708559366483366,
+        "image_count": 426
+      },
+      {
+        "month": "2025-07",
+        "mean_hcho": 0.0001212870959046211,
+        "image_count": 440
+      },
+      {
+        "month": "2025-08",
+        "mean_hcho": 7.928073094735611e-05,
+        "image_count": 440
+      },
+      {
+        "month": "2025-09",
+        "mean_hcho": 0.00011166994023591298,
+        "image_count": 425
+      },
+      {
+        "month": "2025-10",
+        "mean_hcho": 0.00018970658610975444,
+        "image_count": 439
+      },
+      {
+        "month": "2025-11",
+        "mean_hcho": 0.00021457075567345843,
+        "image_count": 424
+      },
+      {
+        "month": "2025-12",
+        "mean_hcho": 0.0002043227949363716,
+        "image_count": 439
+      }
+    ],
+    "rank": 9
+  },
+  {
+    "district": "Nagpur",
+    "hq": "Nagpur",
+    "zone": "Vidarbha",
+    "type": "Urban / Central Logistics Hub",
+    "cpcb_stations": 3,
+    "has_cpcb_ground_truth": true,
+    "annual_mean_hcho": 0.00019143860146275522,
+    "min_hcho": 0.0001265360182742995,
+    "max_hcho": 0.0002694959154726404,
+    "std_hcho": 4.431791845950664e-05,
+    "total_satellite_images": 5170,
+    "centroid": [
+      21.196,
+      79.0202
+    ],
+    "monthly_series": [
+      {
+        "month": "2025-01",
+        "mean_hcho": 0.00018004230226362325,
+        "image_count": 440
+      },
+      {
+        "month": "2025-02",
+        "mean_hcho": 0.00018640676873585857,
+        "image_count": 397
+      },
+      {
+        "month": "2025-03",
+        "mean_hcho": 0.00023356934860807132,
+        "image_count": 436
+      },
+      {
+        "month": "2025-04",
+        "mean_hcho": 0.00025679356802256595,
+        "image_count": 426
+      },
+      {
+        "month": "2025-05",
+        "mean_hcho": 0.0002694959154726404,
+        "image_count": 438
+      },
+      {
+        "month": "2025-06",
+        "mean_hcho": 0.00021630168540633693,
+        "image_count": 426
+      },
+      {
+        "month": "2025-07",
+        "mean_hcho": 0.00015288822764499167,
+        "image_count": 440
+      },
+      {
+        "month": "2025-08",
+        "mean_hcho": 0.0001265360182742995,
+        "image_count": 440
+      },
+      {
+        "month": "2025-09",
+        "mean_hcho": 0.0001631798870948278,
+        "image_count": 425
+      },
+      {
+        "month": "2025-10",
+        "mean_hcho": 0.00016818835629100898,
+        "image_count": 439
+      },
+      {
+        "month": "2025-11",
+        "mean_hcho": 0.00019306751745083885,
+        "image_count": 424
+      },
+      {
+        "month": "2025-12",
+        "mean_hcho": 0.0001507936222879993,
+        "image_count": 439
+      }
+    ],
+    "rank": 10
+  },
+  {
+    "district": "Sindhudurg",
+    "hq": "Oros",
+    "zone": "Konkan",
+    "type": "Rural / Eco-Sensitive Coastal",
+    "cpcb_stations": 0,
+    "has_cpcb_ground_truth": false,
+    "annual_mean_hcho": 0.000187063763837494,
+    "min_hcho": 5.177544015262368e-05,
+    "max_hcho": 0.0003081876621784727,
+    "std_hcho": 8.774993228210776e-05,
+    "total_satellite_images": 5170,
+    "centroid": [
+      16.1498,
+      73.5406
+    ],
+    "monthly_series": [
+      {
+        "month": "2025-01",
+        "mean_hcho": 0.0002422275802486954,
+        "image_count": 440
+      },
+      {
+        "month": "2025-02",
+        "mean_hcho": 0.0002999369074085164,
+        "image_count": 397
+      },
+      {
+        "month": "2025-03",
+        "mean_hcho": 0.0003081876621784727,
+        "image_count": 436
+      },
+      {
+        "month": "2025-04",
+        "mean_hcho": 0.00026885924718239416,
+        "image_count": 426
+      },
+      {
+        "month": "2025-05",
+        "mean_hcho": 0.0001781987133008747,
+        "image_count": 438
+      },
+      {
+        "month": "2025-06",
+        "mean_hcho": 8.767352158368698e-05,
+        "image_count": 426
+      },
+      {
+        "month": "2025-07",
+        "mean_hcho": 9.50750407191232e-05,
+        "image_count": 440
+      },
+      {
+        "month": "2025-08",
+        "mean_hcho": 5.177544015262368e-05,
+        "image_count": 440
+      },
+      {
+        "month": "2025-09",
+        "mean_hcho": 9.147873740923328e-05,
+        "image_count": 425
+      },
+      {
+        "month": "2025-10",
+        "mean_hcho": 0.00018985546879009965,
+        "image_count": 439
+      },
+      {
+        "month": "2025-11",
+        "mean_hcho": 0.00022043288531366735,
+        "image_count": 424
+      },
+      {
+        "month": "2025-12",
+        "mean_hcho": 0.0002110639617625404,
+        "image_count": 439
+      }
+    ],
+    "rank": 11
+  },
+  {
+    "district": "Wardha",
+    "hq": "Wardha",
+    "zone": "Vidarbha",
+    "type": "Rural / Agro-Industrial",
+    "cpcb_stations": 0,
+    "has_cpcb_ground_truth": false,
+    "annual_mean_hcho": 0.00018280636781366842,
+    "min_hcho": 0.00011774293922930946,
+    "max_hcho": 0.00024994560242888006,
+    "std_hcho": 4.1111128454313646e-05,
+    "total_satellite_images": 5170,
+    "centroid": [
+      20.8064,
+      78.5729
+    ],
+    "monthly_series": [
+      {
+        "month": "2025-01",
+        "mean_hcho": 0.0001739806651171353,
+        "image_count": 440
+      },
+      {
+        "month": "2025-02",
+        "mean_hcho": 0.00018324044558026123,
+        "image_count": 397
+      },
+      {
+        "month": "2025-03",
+        "mean_hcho": 0.0002276131618382082,
+        "image_count": 436
+      },
+      {
+        "month": "2025-04",
+        "mean_hcho": 0.000237237870127158,
+        "image_count": 426
+      },
+      {
+        "month": "2025-05",
+        "mean_hcho": 0.00024994560242888006,
+        "image_count": 438
+      },
+      {
+        "month": "2025-06",
+        "mean_hcho": 0.00019587888698168,
+        "image_count": 426
+      },
+      {
+        "month": "2025-07",
+        "mean_hcho": 0.00013423826145659272,
+        "image_count": 440
+      },
+      {
+        "month": "2025-08",
+        "mean_hcho": 0.00011774293922930946,
+        "image_count": 440
+      },
+      {
+        "month": "2025-09",
+        "mean_hcho": 0.0001524364680129256,
+        "image_count": 425
+      },
+      {
+        "month": "2025-10",
+        "mean_hcho": 0.0001736133438720648,
+        "image_count": 439
+      },
+      {
+        "month": "2025-11",
+        "mean_hcho": 0.00019738792953970152,
+        "image_count": 424
+      },
+      {
+        "month": "2025-12",
+        "mean_hcho": 0.00015036083958010405,
+        "image_count": 439
+      }
+    ],
+    "rank": 12
+  },
+  {
+    "district": "Yavatmal",
+    "hq": "Yavatmal",
+    "zone": "Vidarbha",
+    "type": "Rural / Agrarian Cotton Belt",
+    "cpcb_stations": 0,
+    "has_cpcb_ground_truth": false,
+    "annual_mean_hcho": 0.0001816843643400207,
+    "min_hcho": 0.0001175104201887758,
+    "max_hcho": 0.0002579627076727828,
+    "std_hcho": 4.5309032062363604e-05,
+    "total_satellite_images": 5170,
+    "centroid": [
+      20.0418,
+      78.0538
+    ],
+    "monthly_series": [
+      {
+        "month": "2025-01",
+        "mean_hcho": 0.00017632891512498836,
+        "image_count": 440
+      },
+      {
+        "month": "2025-02",
+        "mean_hcho": 0.00019348233425705493,
+        "image_count": 397
+      },
+      {
+        "month": "2025-03",
+        "mean_hcho": 0.00023666711259697631,
+        "image_count": 436
+      },
+      {
+        "month": "2025-04",
+        "mean_hcho": 0.0002430363295649784,
+        "image_count": 426
+      },
+      {
+        "month": "2025-05",
+        "mean_hcho": 0.0002579627076727828,
+        "image_count": 438
+      },
+      {
+        "month": "2025-06",
+        "mean_hcho": 0.00018170743949568824,
+        "image_count": 426
+      },
+      {
+        "month": "2025-07",
+        "mean_hcho": 0.00012773027546814918,
+        "image_count": 440
+      },
+      {
+        "month": "2025-08",
+        "mean_hcho": 0.0001175104201887758,
+        "image_count": 440
+      },
+      {
+        "month": "2025-09",
+        "mean_hcho": 0.00013858590053654048,
+        "image_count": 425
+      },
+      {
+        "month": "2025-10",
+        "mean_hcho": 0.00016442993192756654,
+        "image_count": 439
+      },
+      {
+        "month": "2025-11",
+        "mean_hcho": 0.000185736494645068,
+        "image_count": 424
+      },
+      {
+        "month": "2025-12",
+        "mean_hcho": 0.00015703451060167912,
+        "image_count": 439
+      }
+    ],
+    "rank": 13
+  },
+  {
+    "district": "Pune",
+    "hq": "Pune",
+    "zone": "Western Maharashtra",
+    "type": "Urban / Tech & Manufacturing",
+    "cpcb_stations": 8,
+    "has_cpcb_ground_truth": true,
+    "annual_mean_hcho": 0.00017616169300309456,
+    "min_hcho": 9.548889708797312e-05,
+    "max_hcho": 0.0002394059704748462,
+    "std_hcho": 5.2847106478345696e-05,
+    "total_satellite_images": 5170,
+    "centroid": [
+      18.5163,
+      74.1288
+    ],
+    "monthly_series": [
+      {
+        "month": "2025-01",
+        "mean_hcho": 0.00022916408713763325,
+        "image_count": 440
+      },
+      {
+        "month": "2025-02",
+        "mean_hcho": 0.0002244958017473784,
+        "image_count": 397
+      },
+      {
+        "month": "2025-03",
+        "mean_hcho": 0.0002394059704748462,
+        "image_count": 436
+      },
+      {
+        "month": "2025-04",
+        "mean_hcho": 0.0002324092470007222,
+        "image_count": 426
+      },
+      {
+        "month": "2025-05",
+        "mean_hcho": 0.00020532289965827927,
+        "image_count": 438
+      },
+      {
+        "month": "2025-06",
+        "mean_hcho": 0.00012894578396127973,
+        "image_count": 426
+      },
+      {
+        "month": "2025-07",
+        "mean_hcho": 0.0001047881561253592,
+        "image_count": 440
+      },
+      {
+        "month": "2025-08",
+        "mean_hcho": 9.548889708797312e-05,
+        "image_count": 440
+      },
+      {
+        "month": "2025-09",
+        "mean_hcho": 0.00011874043664371388,
+        "image_count": 425
+      },
+      {
+        "month": "2025-10",
+        "mean_hcho": 0.00016263576047307186,
+        "image_count": 439
+      },
+      {
+        "month": "2025-11",
+        "mean_hcho": 0.00019103315907236245,
+        "image_count": 424
+      },
+      {
+        "month": "2025-12",
+        "mean_hcho": 0.00018151011665451503,
+        "image_count": 439
+      }
+    ],
+    "rank": 14
+  },
+  {
+    "district": "Akola",
+    "hq": "Akola",
+    "zone": "Vidarbha",
+    "type": "Semi-Urban / Cotton Trading",
+    "cpcb_stations": 1,
+    "has_cpcb_ground_truth": true,
+    "annual_mean_hcho": 0.0001750963009314481,
+    "min_hcho": 0.00011117783612404398,
+    "max_hcho": 0.0002401743764908544,
+    "std_hcho": 3.829694540612713e-05,
+    "total_satellite_images": 5170,
+    "centroid": [
+      20.7459,
+      77.1206
+    ],
+    "monthly_series": [
+      {
+        "month": "2025-01",
+        "mean_hcho": 0.00017560153966284027,
+        "image_count": 440
+      },
+      {
+        "month": "2025-02",
+        "mean_hcho": 0.00017687341834908714,
+        "image_count": 397
+      },
+      {
+        "month": "2025-03",
+        "mean_hcho": 0.0002132040207943421,
+        "image_count": 436
+      },
+      {
+        "month": "2025-04",
+        "mean_hcho": 0.00022610193210131444,
+        "image_count": 426
+      },
+      {
+        "month": "2025-05",
+        "mean_hcho": 0.0002401743764908544,
+        "image_count": 438
+      },
+      {
+        "month": "2025-06",
+        "mean_hcho": 0.00018358819128087064,
+        "image_count": 426
+      },
+      {
+        "month": "2025-07",
+        "mean_hcho": 0.00013880701798211955,
+        "image_count": 440
+      },
+      {
+        "month": "2025-08",
+        "mean_hcho": 0.00011117783612404398,
+        "image_count": 440
+      },
+      {
+        "month": "2025-09",
+        "mean_hcho": 0.0001336878312690605,
+        "image_count": 425
+      },
+      {
+        "month": "2025-10",
+        "mean_hcho": 0.00016654282263668443,
+        "image_count": 439
+      },
+      {
+        "month": "2025-11",
+        "mean_hcho": 0.0001830116401087199,
+        "image_count": 424
+      },
+      {
+        "month": "2025-12",
+        "mean_hcho": 0.00015238498437743998,
+        "image_count": 439
+      }
+    ],
+    "rank": 15
+  },
+  {
+    "district": "Nanded",
+    "hq": "Nanded",
+    "zone": "Marathwada",
+    "type": "Semi-Urban / Godavari Basin",
+    "cpcb_stations": 1,
+    "has_cpcb_ground_truth": true,
+    "annual_mean_hcho": 0.0001747803705283761,
+    "min_hcho": 0.00010886703172703906,
+    "max_hcho": 0.00025730904315219693,
+    "std_hcho": 5.247460136397835e-05,
+    "total_satellite_images": 5170,
+    "centroid": [
+      19.2084,
+      77.6826
+    ],
+    "monthly_series": [
+      {
+        "month": "2025-01",
+        "mean_hcho": 0.0001687672959908314,
+        "image_count": 440
+      },
+      {
+        "month": "2025-02",
+        "mean_hcho": 0.0001987101374645664,
+        "image_count": 397
+      },
+      {
+        "month": "2025-03",
+        "mean_hcho": 0.00024416773913815546,
+        "image_count": 436
+      },
+      {
+        "month": "2025-04",
+        "mean_hcho": 0.000252572503221063,
+        "image_count": 426
+      },
+      {
+        "month": "2025-05",
+        "mean_hcho": 0.00025730904315219693,
+        "image_count": 438
+      },
+      {
+        "month": "2025-06",
+        "mean_hcho": 0.00016390568640344867,
+        "image_count": 426
+      },
+      {
+        "month": "2025-07",
+        "mean_hcho": 0.00010886703172703906,
+        "image_count": 440
+      },
+      {
+        "month": "2025-08",
+        "mean_hcho": 0.00011066487699158104,
+        "image_count": 440
+      },
+      {
+        "month": "2025-09",
+        "mean_hcho": 0.00013005833805697435,
+        "image_count": 425
+      },
+      {
+        "month": "2025-10",
+        "mean_hcho": 0.00014598990321526507,
+        "image_count": 439
+      },
+      {
+        "month": "2025-11",
+        "mean_hcho": 0.0001631477493589287,
+        "image_count": 424
+      },
+      {
+        "month": "2025-12",
+        "mean_hcho": 0.00015320414162046285,
+        "image_count": 439
+      }
+    ],
+    "rank": 16
+  },
+  {
+    "district": "Amravati",
+    "hq": "Amravati",
+    "zone": "Vidarbha",
+    "type": "Semi-Urban / Satpura Forests",
+    "cpcb_stations": 1,
+    "has_cpcb_ground_truth": true,
+    "annual_mean_hcho": 0.00017274445642050657,
+    "min_hcho": 0.00012165025125632982,
+    "max_hcho": 0.0002318877063513685,
+    "std_hcho": 3.633257459656578e-05,
+    "total_satellite_images": 5170,
+    "centroid": [
+      21.1647,
+      77.6753
+    ],
+    "monthly_series": [
+      {
+        "month": "2025-01",
+        "mean_hcho": 0.00016566829119988278,
+        "image_count": 440
+      },
+      {
+        "month": "2025-02",
+        "mean_hcho": 0.00017518077577102878,
+        "image_count": 397
+      },
+      {
+        "month": "2025-03",
+        "mean_hcho": 0.00020723245668606544,
+        "image_count": 436
+      },
+      {
+        "month": "2025-04",
+        "mean_hcho": 0.0002294989196415152,
+        "image_count": 426
+      },
+      {
+        "month": "2025-05",
+        "mean_hcho": 0.0002318877063513685,
+        "image_count": 438
+      },
+      {
+        "month": "2025-06",
+        "mean_hcho": 0.0001828710547099004,
+        "image_count": 426
+      },
+      {
+        "month": "2025-07",
+        "mean_hcho": 0.00012763436069853292,
+        "image_count": 440
+      },
+      {
+        "month": "2025-08",
+        "mean_hcho": 0.00012165025125632982,
+        "image_count": 440
+      },
+      {
+        "month": "2025-09",
+        "mean_hcho": 0.00013795329477977235,
+        "image_count": 425
+      },
+      {
+        "month": "2025-10",
+        "mean_hcho": 0.00016011133519973806,
+        "image_count": 439
+      },
+      {
+        "month": "2025-11",
+        "mean_hcho": 0.00018009710579342607,
+        "image_count": 424
+      },
+      {
+        "month": "2025-12",
+        "mean_hcho": 0.00015314792495851832,
+        "image_count": 439
+      }
+    ],
+    "rank": 17
+  },
+  {
+    "district": "Jalgaon",
+    "hq": "Jalgaon",
+    "zone": "Northern Maharashtra",
+    "type": "Semi-Urban / Banana & Agro",
+    "cpcb_stations": 1,
+    "has_cpcb_ground_truth": true,
+    "annual_mean_hcho": 0.00017210696641296357,
+    "min_hcho": 0.0001105398539261858,
+    "max_hcho": 0.000237859582448587,
+    "std_hcho": 3.873822572813183e-05,
+    "total_satellite_images": 5170,
+    "centroid": [
+      20.8825,
+      75.5526
+    ],
+    "monthly_series": [
+      {
+        "month": "2025-01",
+        "mean_hcho": 0.00017803637489494144,
+        "image_count": 440
+      },
+      {
+        "month": "2025-02",
+        "mean_hcho": 0.00017574972728140066,
+        "image_count": 397
+      },
+      {
+        "month": "2025-03",
+        "mean_hcho": 0.00020380161810490063,
+        "image_count": 436
+      },
+      {
+        "month": "2025-04",
+        "mean_hcho": 0.00020769869638751049,
+        "image_count": 426
+      },
+      {
+        "month": "2025-05",
+        "mean_hcho": 0.000237859582448587,
+        "image_count": 438
+      },
+      {
+        "month": "2025-06",
+        "mean_hcho": 0.0001935552202059337,
+        "image_count": 426
+      },
+      {
+        "month": "2025-07",
+        "mean_hcho": 0.00012179254981271147,
+        "image_count": 440
+      },
+      {
+        "month": "2025-08",
+        "mean_hcho": 0.0001105398539261858,
+        "image_count": 440
+      },
+      {
+        "month": "2025-09",
+        "mean_hcho": 0.0001264898561455034,
+        "image_count": 425
+      },
+      {
+        "month": "2025-10",
+        "mean_hcho": 0.00016704512497875572,
+        "image_count": 439
+      },
+      {
+        "month": "2025-11",
+        "mean_hcho": 0.000193428419739412,
+        "image_count": 424
+      },
+      {
+        "month": "2025-12",
+        "mean_hcho": 0.00014928657302972067,
+        "image_count": 439
+      }
+    ],
+    "rank": 18
+  },
+  {
+    "district": "Parbhani",
+    "hq": "Parbhani",
+    "zone": "Marathwada",
+    "type": "Rural / Agrarian University",
+    "cpcb_stations": 0,
+    "has_cpcb_ground_truth": false,
+    "annual_mean_hcho": 0.00017185130495075586,
+    "min_hcho": 0.00010719211348520416,
+    "max_hcho": 0.00024065840242385556,
+    "std_hcho": 4.4534111204425135e-05,
+    "total_satellite_images": 5170,
+    "centroid": [
+      19.3103,
+      76.7014
+    ],
+    "monthly_series": [
+      {
+        "month": "2025-01",
+        "mean_hcho": 0.00018445762726819036,
+        "image_count": 440
+      },
+      {
+        "month": "2025-02",
+        "mean_hcho": 0.00018576540774317243,
+        "image_count": 397
+      },
+      {
+        "month": "2025-03",
+        "mean_hcho": 0.000228987021512222,
+        "image_count": 436
+      },
+      {
+        "month": "2025-04",
+        "mean_hcho": 0.00023443071915277795,
+        "image_count": 426
+      },
+      {
+        "month": "2025-05",
+        "mean_hcho": 0.00024065840242385556,
+        "image_count": 438
+      },
+      {
+        "month": "2025-06",
+        "mean_hcho": 0.00015193875370470838,
+        "image_count": 426
+      },
+      {
+        "month": "2025-07",
+        "mean_hcho": 0.00013084600392552194,
+        "image_count": 440
+      },
+      {
+        "month": "2025-08",
+        "mean_hcho": 0.00010719211348520416,
+        "image_count": 440
+      },
+      {
+        "month": "2025-09",
+        "mean_hcho": 0.0001222403842878918,
+        "image_count": 425
+      },
+      {
+        "month": "2025-10",
+        "mean_hcho": 0.00014713711816542632,
+        "image_count": 439
+      },
+      {
+        "month": "2025-11",
+        "mean_hcho": 0.00017146223996374857,
+        "image_count": 424
+      },
+      {
+        "month": "2025-12",
+        "mean_hcho": 0.00015709986777635057,
+        "image_count": 439
+      }
+    ],
+    "rank": 19
+  },
+  {
+    "district": "Kolhapur",
+    "hq": "Kolhapur",
+    "zone": "Western Maharashtra",
+    "type": "Semi-Urban / Sugar Belt",
+    "cpcb_stations": 1,
+    "has_cpcb_ground_truth": true,
+    "annual_mean_hcho": 0.00017082039693160628,
+    "min_hcho": 6.904352359874648e-05,
+    "max_hcho": 0.0002671711209894508,
+    "std_hcho": 7.232964443426007e-05,
+    "total_satellite_images": 5170,
+    "centroid": [
+      16.4485,
+      74.1296
+    ],
+    "monthly_series": [
+      {
+        "month": "2025-01",
+        "mean_hcho": 0.0002287899477941287,
+        "image_count": 440
+      },
+      {
+        "month": "2025-02",
+        "mean_hcho": 0.000265382642110612,
+        "image_count": 397
+      },
+      {
+        "month": "2025-03",
+        "mean_hcho": 0.0002671711209894508,
+        "image_count": 436
+      },
+      {
+        "month": "2025-04",
+        "mean_hcho": 0.0002507228687269602,
+        "image_count": 426
+      },
+      {
+        "month": "2025-05",
+        "mean_hcho": 0.00017864756814485255,
+        "image_count": 438
+      },
+      {
+        "month": "2025-06",
+        "mean_hcho": 0.00010393182789202596,
+        "image_count": 426
+      },
+      {
+        "month": "2025-07",
+        "mean_hcho": 8.234996782334991e-05,
+        "image_count": 440
+      },
+      {
+        "month": "2025-08",
+        "mean_hcho": 6.904352359874648e-05,
+        "image_count": 440
+      },
+      {
+        "month": "2025-09",
+        "mean_hcho": 9.072830070576808e-05,
+        "image_count": 425
+      },
+      {
+        "month": "2025-10",
+        "mean_hcho": 0.0001568699686926479,
+        "image_count": 439
+      },
+      {
+        "month": "2025-11",
+        "mean_hcho": 0.00018648975485244408,
+        "image_count": 424
+      },
+      {
+        "month": "2025-12",
+        "mean_hcho": 0.0001697172718482891,
+        "image_count": 439
+      }
+    ],
+    "rank": 20
+  },
+  {
+    "district": "Washim",
+    "hq": "Washim",
+    "zone": "Vidarbha",
+    "type": "Rural / Rainfed Agriculture",
+    "cpcb_stations": 0,
+    "has_cpcb_ground_truth": false,
+    "annual_mean_hcho": 0.00016979745663821112,
+    "min_hcho": 0.00011300401226940822,
+    "max_hcho": 0.00022678624745558056,
+    "std_hcho": 4.046552315408189e-05,
+    "total_satellite_images": 5170,
+    "centroid": [
+      20.2816,
+      77.2539
+    ],
+    "monthly_series": [
+      {
+        "month": "2025-01",
+        "mean_hcho": 0.0001675546797327816,
+        "image_count": 440
+      },
+      {
+        "month": "2025-02",
+        "mean_hcho": 0.00018011423487949356,
+        "image_count": 397
+      },
+      {
+        "month": "2025-03",
+        "mean_hcho": 0.00022678624745558056,
+        "image_count": 436
+      },
+      {
+        "month": "2025-04",
+        "mean_hcho": 0.00022513421607634463,
+        "image_count": 426
+      },
+      {
+        "month": "2025-05",
+        "mean_hcho": 0.00022549104176518975,
+        "image_count": 438
+      },
+      {
+        "month": "2025-06",
+        "mean_hcho": 0.0001828358755332871,
+        "image_count": 426
+      },
+      {
+        "month": "2025-07",
+        "mean_hcho": 0.00012016067176981956,
+        "image_count": 440
+      },
+      {
+        "month": "2025-08",
+        "mean_hcho": 0.00011300401226940822,
+        "image_count": 440
+      },
+      {
+        "month": "2025-09",
+        "mean_hcho": 0.00012879111488224026,
+        "image_count": 425
+      },
+      {
+        "month": "2025-10",
+        "mean_hcho": 0.0001498493057665072,
+        "image_count": 439
+      },
+      {
+        "month": "2025-11",
+        "mean_hcho": 0.00017144814285813365,
+        "image_count": 424
+      },
+      {
+        "month": "2025-12",
+        "mean_hcho": 0.00014639993666974732,
+        "image_count": 439
+      }
+    ],
+    "rank": 21
+  },
+  {
+    "district": "Hingoli",
+    "hq": "Hingoli",
+    "zone": "Marathwada",
+    "type": "Rural / Drought-Prone Agro",
+    "cpcb_stations": 0,
+    "has_cpcb_ground_truth": false,
+    "annual_mean_hcho": 0.00016918430948651637,
+    "min_hcho": 0.00010309238548740844,
+    "max_hcho": 0.00024115105877725191,
+    "std_hcho": 4.6563189098208054e-05,
+    "total_satellite_images": 5170,
+    "centroid": [
+      19.5947,
+      77.0932
+    ],
+    "monthly_series": [
+      {
+        "month": "2025-01",
+        "mean_hcho": 0.0001775126583606708,
+        "image_count": 440
+      },
+      {
+        "month": "2025-02",
+        "mean_hcho": 0.00018921699449265123,
+        "image_count": 397
+      },
+      {
+        "month": "2025-03",
+        "mean_hcho": 0.00024115105877725191,
+        "image_count": 436
+      },
+      {
+        "month": "2025-04",
+        "mean_hcho": 0.00023333861946446243,
+        "image_count": 426
+      },
+      {
+        "month": "2025-05",
+        "mean_hcho": 0.00022371842254884127,
+        "image_count": 438
+      },
+      {
+        "month": "2025-06",
+        "mean_hcho": 0.0001621346471551515,
+        "image_count": 426
+      },
+      {
+        "month": "2025-07",
+        "mean_hcho": 0.00010652913856339048,
+        "image_count": 440
+      },
+      {
+        "month": "2025-08",
+        "mean_hcho": 0.00010309238548740844,
+        "image_count": 440
+      },
+      {
+        "month": "2025-09",
+        "mean_hcho": 0.00012169576066067668,
+        "image_count": 425
+      },
+      {
+        "month": "2025-10",
+        "mean_hcho": 0.00015328914942373372,
+        "image_count": 439
+      },
+      {
+        "month": "2025-11",
+        "mean_hcho": 0.00016482302340092646,
+        "image_count": 424
+      },
+      {
+        "month": "2025-12",
+        "mean_hcho": 0.00015370985550303156,
+        "image_count": 439
+      }
+    ],
+    "rank": 22
+  },
+  {
+    "district": "Nandurbar",
+    "hq": "Nandurbar",
+    "zone": "Northern Maharashtra",
+    "type": "Rural / Tribal Borderland",
+    "cpcb_stations": 0,
+    "has_cpcb_ground_truth": false,
+    "annual_mean_hcho": 0.00016811811953853402,
+    "min_hcho": 0.00010524914076102678,
+    "max_hcho": 0.0002204493185561622,
+    "std_hcho": 3.5924457251062104e-05,
+    "total_satellite_images": 5170,
+    "centroid": [
+      21.5228,
+      74.3262
+    ],
+    "monthly_series": [
+      {
+        "month": "2025-01",
+        "mean_hcho": 0.00018473368483013856,
+        "image_count": 440
+      },
+      {
+        "month": "2025-02",
+        "mean_hcho": 0.0001817232161369477,
+        "image_count": 397
+      },
+      {
+        "month": "2025-03",
+        "mean_hcho": 0.00020012640728182343,
+        "image_count": 436
+      },
+      {
+        "month": "2025-04",
+        "mean_hcho": 0.00018308463971291277,
+        "image_count": 426
+      },
+      {
+        "month": "2025-05",
+        "mean_hcho": 0.00020925149370143952,
+        "image_count": 438
+      },
+      {
+        "month": "2025-06",
+        "mean_hcho": 0.0002204493185561622,
+        "image_count": 426
+      },
+      {
+        "month": "2025-07",
+        "mean_hcho": 0.00011773074258061932,
+        "image_count": 440
+      },
+      {
+        "month": "2025-08",
+        "mean_hcho": 0.00010524914076102678,
+        "image_count": 440
+      },
+      {
+        "month": "2025-09",
+        "mean_hcho": 0.0001423894380116966,
+        "image_count": 425
+      },
+      {
+        "month": "2025-10",
+        "mean_hcho": 0.00015483804649847437,
+        "image_count": 439
+      },
+      {
+        "month": "2025-11",
+        "mean_hcho": 0.00017561066166811383,
+        "image_count": 424
+      },
+      {
+        "month": "2025-12",
+        "mean_hcho": 0.00014223064472305367,
+        "image_count": 439
+      }
+    ],
+    "rank": 23
+  },
+  {
+    "district": "Solapur",
+    "hq": "Solapur",
+    "zone": "Western Maharashtra",
+    "type": "Semi-Urban / Textile & Sugar",
+    "cpcb_stations": 1,
+    "has_cpcb_ground_truth": true,
+    "annual_mean_hcho": 0.0001678800288065014,
+    "min_hcho": 8.245209255214984e-05,
+    "max_hcho": 0.00023656243307780515,
+    "std_hcho": 5.128152340231009e-05,
+    "total_satellite_images": 5170,
+    "centroid": [
+      17.8365,
+      75.4245
+    ],
+    "monthly_series": [
+      {
+        "month": "2025-01",
+        "mean_hcho": 0.00019120486261077103,
+        "image_count": 440
+      },
+      {
+        "month": "2025-02",
+        "mean_hcho": 0.0002176405124690208,
+        "image_count": 397
+      },
+      {
+        "month": "2025-03",
+        "mean_hcho": 0.00023656243307780515,
+        "image_count": 436
+      },
+      {
+        "month": "2025-04",
+        "mean_hcho": 0.00023182638791247268,
+        "image_count": 426
+      },
+      {
+        "month": "2025-05",
+        "mean_hcho": 0.00021016473345240936,
+        "image_count": 438
+      },
+      {
+        "month": "2025-06",
+        "mean_hcho": 0.00013381483113971362,
+        "image_count": 426
+      },
+      {
+        "month": "2025-07",
+        "mean_hcho": 0.00010905798691736822,
+        "image_count": 440
+      },
+      {
+        "month": "2025-08",
+        "mean_hcho": 8.245209255214984e-05,
+        "image_count": 440
+      },
+      {
+        "month": "2025-09",
+        "mean_hcho": 0.00011650770193075216,
+        "image_count": 425
+      },
+      {
+        "month": "2025-10",
+        "mean_hcho": 0.00014165716710198714,
+        "image_count": 439
+      },
+      {
+        "month": "2025-11",
+        "mean_hcho": 0.00016755048672638658,
+        "image_count": 424
+      },
+      {
+        "month": "2025-12",
+        "mean_hcho": 0.00017612114978718063,
+        "image_count": 439
+      }
+    ],
+    "rank": 24
+  },
+  {
+    "district": "Buldana",
+    "hq": "Buldhana",
+    "zone": "Vidarbha",
+    "type": "Rural / Agro & Lonar Basin",
+    "cpcb_stations": 0,
+    "has_cpcb_ground_truth": false,
+    "annual_mean_hcho": 0.0001674364869887617,
+    "min_hcho": 0.00010745550756383864,
+    "max_hcho": 0.00023197150192005823,
+    "std_hcho": 3.902962143944128e-05,
+    "total_satellite_images": 5170,
+    "centroid": [
+      20.5663,
+      76.3901
+    ],
+    "monthly_series": [
+      {
+        "month": "2025-01",
+        "mean_hcho": 0.00017206932354211875,
+        "image_count": 440
+      },
+      {
+        "month": "2025-02",
+        "mean_hcho": 0.00017080747801213888,
+        "image_count": 397
+      },
+      {
+        "month": "2025-03",
+        "mean_hcho": 0.0002089466062975336,
+        "image_count": 436
+      },
+      {
+        "month": "2025-04",
+        "mean_hcho": 0.00021158893309042743,
+        "image_count": 426
+      },
+      {
+        "month": "2025-05",
+        "mean_hcho": 0.00023197150192005823,
+        "image_count": 438
+      },
+      {
+        "month": "2025-06",
+        "mean_hcho": 0.00018760531801213304,
+        "image_count": 426
+      },
+      {
+        "month": "2025-07",
+        "mean_hcho": 0.0001205329635450318,
+        "image_count": 440
+      },
+      {
+        "month": "2025-08",
+        "mean_hcho": 0.00010745550756383864,
+        "image_count": 440
+      },
+      {
+        "month": "2025-09",
+        "mean_hcho": 0.00012398443995161786,
+        "image_count": 425
+      },
+      {
+        "month": "2025-10",
+        "mean_hcho": 0.00015280527390665495,
+        "image_count": 439
+      },
+      {
+        "month": "2025-11",
+        "mean_hcho": 0.0001763860528235254,
+        "image_count": 424
+      },
+      {
+        "month": "2025-12",
+        "mean_hcho": 0.00014508444520006203,
+        "image_count": 439
+      }
+    ],
+    "rank": 25
+  },
+  {
+    "district": "Dhule",
+    "hq": "Dhule",
+    "zone": "Northern Maharashtra",
+    "type": "Rural / Agro-Industrial",
+    "cpcb_stations": 0,
+    "has_cpcb_ground_truth": false,
+    "annual_mean_hcho": 0.00016738792039350874,
+    "min_hcho": 0.0001038380076743403,
+    "max_hcho": 0.00020902255978276352,
+    "std_hcho": 3.5545166463292606e-05,
+    "total_satellite_images": 5170,
+    "centroid": [
+      21.2736,
+      74.5866
+    ],
+    "monthly_series": [
+      {
+        "month": "2025-01",
+        "mean_hcho": 0.00018790261652286,
+        "image_count": 440
+      },
+      {
+        "month": "2025-02",
+        "mean_hcho": 0.0001797213465394986,
+        "image_count": 397
+      },
+      {
+        "month": "2025-03",
+        "mean_hcho": 0.00020902255978276352,
+        "image_count": 436
+      },
+      {
+        "month": "2025-04",
+        "mean_hcho": 0.00018892469545534423,
+        "image_count": 426
+      },
+      {
+        "month": "2025-05",
+        "mean_hcho": 0.00020484846352053723,
+        "image_count": 438
+      },
+      {
+        "month": "2025-06",
+        "mean_hcho": 0.00020373869439975557,
+        "image_count": 426
+      },
+      {
+        "month": "2025-07",
+        "mean_hcho": 0.00011311213721020608,
+        "image_count": 440
+      },
+      {
+        "month": "2025-08",
+        "mean_hcho": 0.0001038380076743403,
+        "image_count": 440
+      },
+      {
+        "month": "2025-09",
+        "mean_hcho": 0.00014747270627199035,
+        "image_count": 425
+      },
+      {
+        "month": "2025-10",
+        "mean_hcho": 0.00015980706307229176,
+        "image_count": 439
+      },
+      {
+        "month": "2025-11",
+        "mean_hcho": 0.00017335766713479054,
+        "image_count": 424
+      },
+      {
+        "month": "2025-12",
+        "mean_hcho": 0.00013690908713772632,
+        "image_count": 439
+      }
+    ],
+    "rank": 26
+  },
+  {
+    "district": "Jalna",
+    "hq": "Jalna",
+    "zone": "Marathwada",
+    "type": "Rural / Steel & Seed Capital",
+    "cpcb_stations": 0,
+    "has_cpcb_ground_truth": false,
+    "annual_mean_hcho": 0.00016658438218914316,
+    "min_hcho": 0.00010513429601973826,
+    "max_hcho": 0.00022304620344474973,
+    "std_hcho": 4.054675730027123e-05,
+    "total_satellite_images": 5170,
+    "centroid": [
+      19.9841,
+      75.9846
+    ],
+    "monthly_series": [
+      {
+        "month": "2025-01",
+        "mean_hcho": 0.0001808437602176384,
+        "image_count": 440
+      },
+      {
+        "month": "2025-02",
+        "mean_hcho": 0.00017517421545717887,
+        "image_count": 397
+      },
+      {
+        "month": "2025-03",
+        "mean_hcho": 0.00021954380958783923,
+        "image_count": 436
+      },
+      {
+        "month": "2025-04",
+        "mean_hcho": 0.00022304620344474973,
+        "image_count": 426
+      },
+      {
+        "month": "2025-05",
+        "mean_hcho": 0.00022287183298649288,
+        "image_count": 438
+      },
+      {
+        "month": "2025-06",
+        "mean_hcho": 0.00016168565003096176,
+        "image_count": 426
+      },
+      {
+        "month": "2025-07",
+        "mean_hcho": 0.0001158222439670892,
+        "image_count": 440
+      },
+      {
+        "month": "2025-08",
+        "mean_hcho": 0.00010513429601973826,
+        "image_count": 440
+      },
+      {
+        "month": "2025-09",
+        "mean_hcho": 0.00012262042692376486,
+        "image_count": 425
+      },
+      {
+        "month": "2025-10",
+        "mean_hcho": 0.00015670964370462885,
+        "image_count": 439
+      },
+      {
+        "month": "2025-11",
+        "mean_hcho": 0.00016426615183132495,
+        "image_count": 424
+      },
+      {
+        "month": "2025-12",
+        "mean_hcho": 0.0001512943520983109,
+        "image_count": 439
+      }
+    ],
+    "rank": 27
+  },
+  {
+    "district": "Satara",
+    "hq": "Satara",
+    "zone": "Western Maharashtra",
+    "type": "Rural / Highland & Valleys",
+    "cpcb_stations": 0,
+    "has_cpcb_ground_truth": false,
+    "annual_mean_hcho": 0.00016614907035742422,
+    "min_hcho": 7.88972357427781e-05,
+    "max_hcho": 0.000246318301537497,
+    "std_hcho": 5.7606641194441486e-05,
+    "total_satellite_images": 5170,
+    "centroid": [
+      17.6736,
+      74.1802
+    ],
+    "monthly_series": [
+      {
+        "month": "2025-01",
+        "mean_hcho": 0.00020729389330168644,
+        "image_count": 440
+      },
+      {
+        "month": "2025-02",
+        "mean_hcho": 0.00022292732735871987,
+        "image_count": 397
+      },
+      {
+        "month": "2025-03",
+        "mean_hcho": 0.000246318301537497,
+        "image_count": 436
+      },
+      {
+        "month": "2025-04",
+        "mean_hcho": 0.0002429420264121846,
+        "image_count": 426
+      },
+      {
+        "month": "2025-05",
+        "mean_hcho": 0.0001880064737680149,
+        "image_count": 438
+      },
+      {
+        "month": "2025-06",
+        "mean_hcho": 0.00011646743046669836,
+        "image_count": 426
+      },
+      {
+        "month": "2025-07",
+        "mean_hcho": 0.00010420898958860972,
+        "image_count": 440
+      },
+      {
+        "month": "2025-08",
+        "mean_hcho": 7.88972357427781e-05,
+        "image_count": 440
+      },
+      {
+        "month": "2025-09",
+        "mean_hcho": 0.00010054130064278782,
+        "image_count": 425
+      },
+      {
+        "month": "2025-10",
+        "mean_hcho": 0.00014373404886166367,
+        "image_count": 439
+      },
+      {
+        "month": "2025-11",
+        "mean_hcho": 0.00017334919324623845,
+        "image_count": 424
+      },
+      {
+        "month": "2025-12",
+        "mean_hcho": 0.00016910262336221197,
+        "image_count": 439
+      }
+    ],
+    "rank": 28
+  },
+  {
+    "district": "Ahmednagar",
+    "hq": "Ahilyanagar",
+    "zone": "Western Maharashtra",
+    "type": "Rural / Agrarian & Dairy",
+    "cpcb_stations": 0,
+    "has_cpcb_ground_truth": false,
+    "annual_mean_hcho": 0.00016299749675214746,
+    "min_hcho": 0.00010166248927667932,
+    "max_hcho": 0.00021338476127489653,
+    "std_hcho": 3.778919533415376e-05,
+    "total_satellite_images": 5170,
+    "centroid": [
+      19.2173,
+      74.6916
+    ],
+    "monthly_series": [
+      {
+        "month": "2025-01",
+        "mean_hcho": 0.00019299673374527853,
+        "image_count": 440
+      },
+      {
+        "month": "2025-02",
+        "mean_hcho": 0.00018874184690757695,
+        "image_count": 397
+      },
+      {
+        "month": "2025-03",
+        "mean_hcho": 0.00021338476127489653,
+        "image_count": 436
+      },
+      {
+        "month": "2025-04",
+        "mean_hcho": 0.00020233610896176144,
+        "image_count": 426
+      },
+      {
+        "month": "2025-05",
+        "mean_hcho": 0.00020243085178860249,
+        "image_count": 438
+      },
+      {
+        "month": "2025-06",
+        "mean_hcho": 0.00014525029617533977,
+        "image_count": 426
+      },
+      {
+        "month": "2025-07",
+        "mean_hcho": 0.00011492285311050976,
+        "image_count": 440
+      },
+      {
+        "month": "2025-08",
+        "mean_hcho": 0.00010166248927667932,
+        "image_count": 440
+      },
+      {
+        "month": "2025-09",
+        "mean_hcho": 0.00012121029602379548,
+        "image_count": 425
+      },
+      {
+        "month": "2025-10",
+        "mean_hcho": 0.00014440897133150793,
+        "image_count": 439
+      },
+      {
+        "month": "2025-11",
+        "mean_hcho": 0.0001675418609425837,
+        "image_count": 424
+      },
+      {
+        "month": "2025-12",
+        "mean_hcho": 0.00016108289148723766,
+        "image_count": 439
+      }
+    ],
+    "rank": 29
+  },
+  {
+    "district": "Latur",
+    "hq": "Latur",
+    "zone": "Marathwada",
+    "type": "Semi-Urban / Trade Hub",
+    "cpcb_stations": 1,
+    "has_cpcb_ground_truth": true,
+    "annual_mean_hcho": 0.00016257872786419768,
+    "min_hcho": 9.516194469474345e-05,
+    "max_hcho": 0.00023391447756638284,
+    "std_hcho": 4.5523917911155326e-05,
+    "total_satellite_images": 5170,
+    "centroid": [
+      18.3479,
+      76.7587
+    ],
+    "monthly_series": [
+      {
+        "month": "2025-01",
+        "mean_hcho": 0.0001628134103429734,
+        "image_count": 440
+      },
+      {
+        "month": "2025-02",
+        "mean_hcho": 0.0001870818259884258,
+        "image_count": 397
+      },
+      {
+        "month": "2025-03",
+        "mean_hcho": 0.0002234535163999192,
+        "image_count": 436
+      },
+      {
+        "month": "2025-04",
+        "mean_hcho": 0.00023391447756638284,
+        "image_count": 426
+      },
+      {
+        "month": "2025-05",
+        "mean_hcho": 0.0002218737759148652,
+        "image_count": 438
+      },
+      {
+        "month": "2025-06",
+        "mean_hcho": 0.00013719817509976642,
+        "image_count": 426
+      },
+      {
+        "month": "2025-07",
+        "mean_hcho": 0.0001229888345427934,
+        "image_count": 440
+      },
+      {
+        "month": "2025-08",
+        "mean_hcho": 9.516194469474345e-05,
+        "image_count": 440
+      },
+      {
+        "month": "2025-09",
+        "mean_hcho": 0.00011834900242235118,
+        "image_count": 425
+      },
+      {
+        "month": "2025-10",
+        "mean_hcho": 0.00012996206083719302,
+        "image_count": 439
+      },
+      {
+        "month": "2025-11",
+        "mean_hcho": 0.0001655765789813768,
+        "image_count": 424
+      },
+      {
+        "month": "2025-12",
+        "mean_hcho": 0.00015257113157958162,
+        "image_count": 439
+      }
+    ],
+    "rank": 30
+  },
+  {
+    "district": "Aurangabad",
+    "hq": "Chhatrapati Sambhajinagar",
+    "zone": "Marathwada",
+    "type": "Urban / Heritage & Auto Hub",
+    "cpcb_stations": 2,
+    "has_cpcb_ground_truth": true,
+    "annual_mean_hcho": 0.00016238312052328267,
+    "min_hcho": 0.00010320126352503754,
+    "max_hcho": 0.0002144779176282078,
+    "std_hcho": 3.610313545164158e-05,
+    "total_satellite_images": 5170,
+    "centroid": [
+      20.0975,
+      75.3198
+    ],
+    "monthly_series": [
+      {
+        "month": "2025-01",
+        "mean_hcho": 0.00018666618253794783,
+        "image_count": 440
+      },
+      {
+        "month": "2025-02",
+        "mean_hcho": 0.00017386072922171924,
+        "image_count": 397
+      },
+      {
+        "month": "2025-03",
+        "mean_hcho": 0.00020553577128449573,
+        "image_count": 436
+      },
+      {
+        "month": "2025-04",
+        "mean_hcho": 0.0001983718857988611,
+        "image_count": 426
+      },
+      {
+        "month": "2025-05",
+        "mean_hcho": 0.0002144779176282078,
+        "image_count": 438
+      },
+      {
+        "month": "2025-06",
+        "mean_hcho": 0.00016070605904919686,
+        "image_count": 426
+      },
+      {
+        "month": "2025-07",
+        "mean_hcho": 0.0001228219806898002,
+        "image_count": 440
+      },
+      {
+        "month": "2025-08",
+        "mean_hcho": 0.00010320126352503754,
+        "image_count": 440
+      },
+      {
+        "month": "2025-09",
+        "mean_hcho": 0.00011453541971823276,
+        "image_count": 425
+      },
+      {
+        "month": "2025-10",
+        "mean_hcho": 0.00015294720339260686,
+        "image_count": 439
+      },
+      {
+        "month": "2025-11",
+        "mean_hcho": 0.00016898769279380044,
+        "image_count": 424
+      },
+      {
+        "month": "2025-12",
+        "mean_hcho": 0.00014648534063948582,
+        "image_count": 439
+      }
+    ],
+    "rank": 31
+  },
+  {
+    "district": "Sangli",
+    "hq": "Sangli",
+    "zone": "Western Maharashtra",
+    "type": "Rural / Turmeric & Grape Belt",
+    "cpcb_stations": 0,
+    "has_cpcb_ground_truth": false,
+    "annual_mean_hcho": 0.0001616770485071413,
+    "min_hcho": 8.088979581246137e-05,
+    "max_hcho": 0.00023706288562269588,
+    "std_hcho": 5.5650237186434106e-05,
+    "total_satellite_images": 5170,
+    "centroid": [
+      17.1543,
+      74.7076
+    ],
+    "monthly_series": [
+      {
+        "month": "2025-01",
+        "mean_hcho": 0.00019215930791698224,
+        "image_count": 440
+      },
+      {
+        "month": "2025-02",
+        "mean_hcho": 0.0002285660569849412,
+        "image_count": 397
+      },
+      {
+        "month": "2025-03",
+        "mean_hcho": 0.00023706288562269588,
+        "image_count": 436
+      },
+      {
+        "month": "2025-04",
+        "mean_hcho": 0.00022935666243647612,
+        "image_count": 426
+      },
+      {
+        "month": "2025-05",
+        "mean_hcho": 0.00018286798128937213,
+        "image_count": 438
+      },
+      {
+        "month": "2025-06",
+        "mean_hcho": 0.0001104118263008909,
+        "image_count": 426
+      },
+      {
+        "month": "2025-07",
+        "mean_hcho": 8.978718716257506e-05,
+        "image_count": 440
+      },
+      {
+        "month": "2025-08",
+        "mean_hcho": 8.088979581246137e-05,
+        "image_count": 440
+      },
+      {
+        "month": "2025-09",
+        "mean_hcho": 0.00010385539603477328,
+        "image_count": 425
+      },
+      {
+        "month": "2025-10",
+        "mean_hcho": 0.00014966211539617203,
+        "image_count": 439
+      },
+      {
+        "month": "2025-11",
+        "mean_hcho": 0.00017350315822893888,
+        "image_count": 424
+      },
+      {
+        "month": "2025-12",
+        "mean_hcho": 0.0001620022088994167,
+        "image_count": 439
+      }
+    ],
+    "rank": 32
+  },
+  {
+    "district": "Bid",
+    "hq": "Beed",
+    "zone": "Marathwada",
+    "type": "Rural / Rainfed Agrarian",
+    "cpcb_stations": 0,
+    "has_cpcb_ground_truth": false,
+    "annual_mean_hcho": 0.00016144272523304327,
+    "min_hcho": 9.598935685949273e-05,
+    "max_hcho": 0.00022211933444056897,
+    "std_hcho": 4.127841524794021e-05,
+    "total_satellite_images": 5170,
+    "centroid": [
+      18.9517,
+      75.6944
+    ],
+    "monthly_series": [
+      {
+        "month": "2025-01",
+        "mean_hcho": 0.00017924850095247993,
+        "image_count": 440
+      },
+      {
+        "month": "2025-02",
+        "mean_hcho": 0.00018665179443566973,
+        "image_count": 397
+      },
+      {
+        "month": "2025-03",
+        "mean_hcho": 0.00022211933444056897,
+        "image_count": 436
+      },
+      {
+        "month": "2025-04",
+        "mean_hcho": 0.00021176963750871376,
+        "image_count": 426
+      },
+      {
+        "month": "2025-05",
+        "mean_hcho": 0.0002127953408535673,
+        "image_count": 438
+      },
+      {
+        "month": "2025-06",
+        "mean_hcho": 0.0001459523926683448,
+        "image_count": 426
+      },
+      {
+        "month": "2025-07",
+        "mean_hcho": 0.00011315736631625209,
+        "image_count": 440
+      },
+      {
+        "month": "2025-08",
+        "mean_hcho": 9.598935685949273e-05,
+        "image_count": 440
+      },
+      {
+        "month": "2025-09",
+        "mean_hcho": 0.00012410495126519266,
+        "image_count": 425
+      },
+      {
+        "month": "2025-10",
+        "mean_hcho": 0.00013840066428460736,
+        "image_count": 439
+      },
+      {
+        "month": "2025-11",
+        "mean_hcho": 0.00015768859994157817,
+        "image_count": 424
+      },
+      {
+        "month": "2025-12",
+        "mean_hcho": 0.0001494347632700521,
+        "image_count": 439
+      }
+    ],
+    "rank": 33
+  },
+  {
+    "district": "Nashik",
+    "hq": "Nashik",
+    "zone": "Northern Maharashtra",
+    "type": "Urban / Grape & Industrial",
+    "cpcb_stations": 2,
+    "has_cpcb_ground_truth": true,
+    "annual_mean_hcho": 0.00016106597462488417,
+    "min_hcho": 0.00010299037172705575,
+    "max_hcho": 0.00020391846030252768,
+    "std_hcho": 3.44125303756773e-05,
+    "total_satellite_images": 5170,
+    "centroid": [
+      20.2668,
+      74.0376
+    ],
+    "monthly_series": [
+      {
+        "month": "2025-01",
+        "mean_hcho": 0.00018821597682769643,
+        "image_count": 440
+      },
+      {
+        "month": "2025-02",
+        "mean_hcho": 0.00017318398091973507,
+        "image_count": 397
+      },
+      {
+        "month": "2025-03",
+        "mean_hcho": 0.00020391846030252768,
+        "image_count": 436
+      },
+      {
+        "month": "2025-04",
+        "mean_hcho": 0.00019811148485124384,
+        "image_count": 426
+      },
+      {
+        "month": "2025-05",
+        "mean_hcho": 0.0001958087104465543,
+        "image_count": 438
+      },
+      {
+        "month": "2025-06",
+        "mean_hcho": 0.00016179654507832375,
+        "image_count": 426
+      },
+      {
+        "month": "2025-07",
+        "mean_hcho": 0.00011017858109467235,
+        "image_count": 440
+      },
+      {
+        "month": "2025-08",
+        "mean_hcho": 0.00010299037172705575,
+        "image_count": 440
+      },
+      {
+        "month": "2025-09",
+        "mean_hcho": 0.00012266032670458748,
+        "image_count": 425
+      },
+      {
+        "month": "2025-10",
+        "mean_hcho": 0.00015399180408099224,
+        "image_count": 439
+      },
+      {
+        "month": "2025-11",
+        "mean_hcho": 0.00017189520993786162,
+        "image_count": 424
+      },
+      {
+        "month": "2025-12",
+        "mean_hcho": 0.00015004024352735943,
+        "image_count": 439
+      }
+    ],
+    "rank": 34
+  },
+  {
+    "district": "Osmanabad",
+    "hq": "Dharashiv",
+    "zone": "Marathwada",
+    "type": "Rural / Dryland Agriculture",
+    "cpcb_stations": 0,
+    "has_cpcb_ground_truth": false,
+    "annual_mean_hcho": 0.0001594114922458925,
+    "min_hcho": 9.373216235619093e-05,
+    "max_hcho": 0.000225860773084138,
+    "std_hcho": 4.627749582244559e-05,
+    "total_satellite_images": 5170,
+    "centroid": [
+      18.1936,
+      75.996
+    ],
+    "monthly_series": [
+      {
+        "month": "2025-01",
+        "mean_hcho": 0.00016587922946364783,
+        "image_count": 440
+      },
+      {
+        "month": "2025-02",
+        "mean_hcho": 0.00019181662485055157,
+        "image_count": 397
+      },
+      {
+        "month": "2025-03",
+        "mean_hcho": 0.0002243043884674591,
+        "image_count": 436
+      },
+      {
+        "month": "2025-04",
+        "mean_hcho": 0.000225860773084138,
+        "image_count": 426
+      },
+      {
+        "month": "2025-05",
+        "mean_hcho": 0.00021190819421366812,
+        "image_count": 438
+      },
+      {
+        "month": "2025-06",
+        "mean_hcho": 0.00012844837775360487,
+        "image_count": 426
+      },
+      {
+        "month": "2025-07",
+        "mean_hcho": 0.00010250556152237755,
+        "image_count": 440
+      },
+      {
+        "month": "2025-08",
+        "mean_hcho": 9.373216235619093e-05,
+        "image_count": 440
+      },
+      {
+        "month": "2025-09",
+        "mean_hcho": 0.00011515765898379624,
+        "image_count": 425
+      },
+      {
+        "month": "2025-10",
+        "mean_hcho": 0.00013634300288065996,
+        "image_count": 439
+      },
+      {
+        "month": "2025-11",
+        "mean_hcho": 0.0001648243887622087,
+        "image_count": 424
+      },
+      {
+        "month": "2025-12",
+        "mean_hcho": 0.00015215754461240727,
+        "image_count": 439
+      }
+    ],
+    "rank": 35
+  }
+]
